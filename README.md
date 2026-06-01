@@ -6,6 +6,10 @@
 |---|---|---|
 | ![Посадки](Screenshots/plantings.png) | ![Задачи](Screenshots/tasks.png) | ![Покупки](Screenshots/shopping.png) |
 
+| Посадки с данными | Задачи с данными | Покупки с данными |
+|---|---|---|
+| ![Посадки](Screenshots/plantings_content.png) | ![Задачи](Screenshots/tasks_content.png) | ![Покупки](Screenshots/shopping_content.png) |
+
 
 
 Мобильный помощник для дачника — ведите записи о посадках, планируйте задачи и отслеживайте список покупок.
